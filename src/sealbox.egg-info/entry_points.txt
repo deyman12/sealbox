@@ -1,0 +1,2 @@
+[console_scripts]
+sealbox = sealbox.cli:main
