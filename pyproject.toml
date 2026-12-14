@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "sealbox"
+name = "sealbox-file"
 version = "1.0.0"
 description = "Encrypt files to a public key or passphrase. X25519 + ChaCha20-Poly1305, standard library only."
 readme = "README.md"
